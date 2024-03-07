@@ -1,6 +1,6 @@
 #                                                       ``Bem vindo a primeira versão do MasterNote``
 ## O diagrama a seguir demonstra as funcionalidades do nosso aplicativo aos seus diferentes tipos de usuários:
-![abc](https://github.com/SSancaSH-Projetos/MasterNote/assets/158601468/eec0f618-58cb-4ad1-9b37-42a197a6fe8f)
+![abc](https://github.com/SSancaSH-Projetos/MasterNote/assets/158601468/3c27dde1-378d-4e67-af0c-b0bd4a2579ca)
 
 ## * Aluno
 O Aluno é capaz de visualizar seu desempenho nas aulas, no que diz respeito as suas competências e capacidades técnicas e socioemocionais com o auxílio de relatórios. Ao final das situações de aprendizagem, poderão verificar quais critérios (Critico e Desejáveis) foram atingidos.
