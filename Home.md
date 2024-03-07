@@ -1,12 +1,10 @@
-#                                                       `` Bem vindo a primeira versão do MasterNode``
-## Com esses textos e imagens, iremos demonstrar o que cada versão do nosso aplicativo vai proporcionar aos seus diferentes tipos usuários, sendo eles:
-
+#                                                       `` Bem vindo a primeira versão do MasterNote``
+## O diagrama a seguir demonstra as funcionalidades do nosso aplicativo aos seus diferentes tipos de usuários:
+![abc](https://github.com/SSancaSH-Projetos/MasterNote/assets/158601468/eec0f618-58cb-4ad1-9b37-42a197a6fe8f)
 ## * Aluno
-Nessa versão, o aluno conseguirá ver seu desempenho nas aula com o auxilio de gráficos e também à cada final de situação de aprendizado ver quais critérios ele conseguiu atingir além de sua própria nota.
+O Aluno é capaz de visualizar seu desempenho nas aulas, no que diz respeito as suas competências e capacidades técnicas e socioemocionais com o auxílio de relatórios. Ao final das situações de aprendizagem, poderão verificar quais critérios (Critico e Desejáveis) foram atingidos.
 ## * Professor
-O acesso do professor ao MasterNode será bem mais abrangente, tendo como suas diferenças ao aluno, o sistema CRUD (Criar, Visualizar, Atualizar e Deletar)
-para as seguintes funções: Turmas, Alunos, Capacidades, Critérios, Situação de Aprendizado, Unidade Curricular, Relatórios.
+O acesso do professor ao MasterNote será bem mais abrangente, possuindo como diferencial as operações CRUD (Criar, Visualizar, Atualizar e Deletar) para as seguintes funções: Turmas, Alunos, Capacidades, Critérios, Situação de Aprendizado, Unidade Curricular, Relatórios.
 ## * Coordenador/ Diretor
-Diferente do professor, o coordenador e o diretor terão apenas uma supervisão do que está acontecendo em todas as funções acima, podendo acessar todas as funções, porém não podendo editar, atualizar ou excluir. 
-
+Diferente do professor, o Coordenador e o Diretor terão apenas uma visualização do que está acontecendo em todas as funções acima, podendo acessá-las somente para a visualização, não sendo possivel editá-las ou excluí-las.
 
